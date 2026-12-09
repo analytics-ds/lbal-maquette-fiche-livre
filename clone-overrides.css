@@ -1,0 +1,19 @@
+/* Styles ajoutés pour les modifications. Uniquement des valeurs relevées dans DA.md. */
+/* Maquette datashake : bouton Vendre ses livres du header (hauteur de ligne conservée) */
+.lbal-sell-btn{padding:6px 14px;margin:-8px 0;}
+.lbal-sell-btn:hover{background:#863cff;color:#ffffff;}
+.lbal-resell sup{font-size:10px;}
+/* Encart revente : une version desktop (colonne d'achat) et une mobile (sous le stock) */
+.lbal-resell-mob{display:block;}
+.lbal-resell-dsk{display:none;}
+.lbal-sell-mob{padding:5px 10px;margin-left:2px;}
+@media (min-width:1024px){.lbal-resell-mob{display:none;}.lbal-resell-dsk{display:block;}.lbal-sell-mob{display:none;}}
+@media (max-width:1023px){.js-header > .jc-flex > *{flex-shrink:0;}.js-header{gap:8px;}.lbal-sell-mob{padding:4px 8px;}}
+@media (max-width:1023px){.lbal-sell-mob{padding:4px 10px;}}
+.lbal-legend{position:fixed;right:16px;bottom:16px;width:340px;max-height:80vh;overflow:auto;background:#fff;border:1px solid #e3d3ff;border-radius:16px;box-shadow:0 12px 32px rgba(16,24,40,.18);padding:16px 18px;z-index:9999;font-family:Poppins1,sans-serif}
+.lbal-legend-title{font-weight:600;font-size:15px;color:#863cff;margin:8px 0}
+.lbal-legend ol{margin:0;padding-left:20px}.lbal-legend li{font-size:12.5px;line-height:19px;color:#101828;margin-bottom:7px}
+.lbal-legend-foot{font-size:11px;color:#98a2b3;margin:8px 0 0}
+.lbal-legend-toggle{border:1px solid #eaecf0;background:#f9fafb;border-radius:9999px;padding:6px 12px;font-size:12px;cursor:pointer;color:#101828}
+body.lbal-hide-annot .lbal-pin,body.lbal-hide-annot .lbal-legend ol,body.lbal-hide-annot .lbal-legend-title,body.lbal-hide-annot .lbal-legend-foot{display:none}
+.lbal-legend{right:auto;left:16px}
