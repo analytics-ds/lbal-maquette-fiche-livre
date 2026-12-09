@@ -17,3 +17,5 @@
 .lbal-legend-toggle{border:1px solid #eaecf0;background:#f9fafb;border-radius:9999px;padding:6px 12px;font-size:12px;cursor:pointer;color:#101828}
 body.lbal-hide-annot .lbal-pin,body.lbal-hide-annot .lbal-legend ol,body.lbal-hide-annot .lbal-legend-title,body.lbal-hide-annot .lbal-legend-foot{display:none}
 .lbal-legend{right:auto;left:16px}
+.lbal-pin{width:26px;height:26px;border-radius:9999px;background:#863cff;color:#fff;font:600 13px/26px Poppins1,sans-serif;text-align:center;z-index:9998;box-shadow:0 0 0 3px #fff}
+body.lbal-hide-annot .lbal-pin{display:none}
